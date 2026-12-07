@@ -10,6 +10,7 @@ abstract: >-
 authors:
   - family-names: Nyborg
     given-names: Gunhild Alvik
+    orcid: "https://orcid.org/0000-0003-3549-5480"
     affiliation: "Oslo University Hospital"
   - family-names: White
     given-names: Richard Aubrey
@@ -25,6 +26,7 @@ authors:
     affiliation: "Oslo University Hospital"
   - family-names: Søraas
     given-names: Arne
+    orcid: "https://orcid.org/0000-0003-1622-591X"
     affiliation: "Oslo University Hospital"
 version: 1.0.0
 date-released: "2026-12-07"
