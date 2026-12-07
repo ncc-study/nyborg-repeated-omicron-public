@@ -1,5 +1,7 @@
 # Fatigue and cognitive symptoms after repeated Omicron infections in vaccinated adults: analysis code
 
+[![DOI](https://zenodo.org/badge/1479098903.svg)](https://zenodo.org/badge/latestdoi/1479098903)
+
 Gunhild Alvik Nyborg, Richard Aubrey White, Anders B. Nygaard, Lina S. H. El Rasheed and Arne Søraas. Oslo University Hospital and the Norwegian Institute of Public Health.
 
 ## The study
