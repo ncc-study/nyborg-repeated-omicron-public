@@ -10,14 +10,20 @@ abstract: >-
 authors:
   - family-names: Nyborg
     given-names: Gunhild Alvik
+    affiliation: "Oslo University Hospital"
   - family-names: White
     given-names: Richard Aubrey
+    affiliation: "Norwegian Institute of Public Health"
   - family-names: Nygaard
     given-names: Anders B.
+    affiliation: "Oslo University Hospital"
   - family-names: El Rasheed
     given-names: Lina S. H.
+    orcid: "https://orcid.org/0009-0000-1544-4518"
+    affiliation: "Oslo University Hospital"
   - family-names: Søraas
     given-names: Arne
+    affiliation: "Oslo University Hospital"
 version: 1.0.0
 date-released: "2026-12-07"
 license: MIT
