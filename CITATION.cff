@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+type: software
+title: "Fatigue and cognitive symptoms after repeated Omicron infections in vaccinated adults: analysis code"
+abstract: >-
+  R code for the complete analysis of a prospective, population-based cohort
+  study in the Norwegian Corona Cohort. The study estimates how repeated
+  SARS-CoV-2 infections in the Omicron era affect persistent fatigue, memory
+  problems and concentration problems in non-hospitalized, vaccinated adults.
+authors:
+  - family-names: Nyborg
+    given-names: Gunhild Alvik
+  - family-names: White
+    given-names: Richard Aubrey
+  - family-names: Nygaard
+    given-names: Anders B.
+  - family-names: El Rasheed
+    given-names: Lina S. H.
+  - family-names: Søraas
+    given-names: Arne
+version: 1.0.0
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/ncc-study/nyborg-repeated-omicron-public"
+keywords:
+  - SARS-CoV-2
+  - COVID-19
+  - Omicron
+  - reinfection
+  - post-COVID-19 condition
+  - fatigue
+  - cognitive symptoms
+  - Norwegian Corona Cohort
+  - cohort study
+  - R
